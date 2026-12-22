@@ -2,6 +2,14 @@
 
 A remix of **GPT-6.3 Astra's** 64k intro from [TheMorpheus407's MorphDemo benchmark](https://github.com/TheMorpheus407/morphdemo-benchmark). The original run is in [`../GPT-6.3-Astra`](../GPT-6.3-Astra), untouched.
 
+<p>
+  <a href="https://youtu.be/8GYIjGL8kDo">
+    <img src="https://img.youtube.com/vi/8GYIjGL8kDo/hqdefault.jpg" alt="Watch the demo on YouTube" width="560">
+  </a>
+  <br>
+  ▶️ <b><a href="https://youtu.be/8GYIjGL8kDo">Watch the video on YouTube</a></b>: the full demo, how it was made and a before/after comparison with the original.
+</p>
+
 `morphdemo-64k` is still **exactly 65,536 bytes** (59,720 bytes used, 5,816 spare). Everything you see and hear is computed in real time from that one file: GLSL shaders, brush-stroke geometry and a synthesized score. There are no video, image or audio files.
 
 This is **not a benchmark entry**. The original was made by the model in a single run. This version was then developed over nine review rounds. In each round I reviewed the new build side by side with the previous one in a comparison player and wrote notes on what should change, and Claude (Anthropic) implemented them.
